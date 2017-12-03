@@ -6,4 +6,4 @@ The game is then started using a loop which contains three functions. The first 
 
 Within the "play" function, we assigned each LED its own buzzer tone. The function also reads through the array for a number of LEDs to light up equal to the level of the game the user is on. We created a delay so that the light flashes for one second and plays the sound for one second. There is then a .2 second delay between each LED that flashes. 
 
-Within the "readInput" function, we use a loop to read the user input for a number equal to the game level. We used a flag as a variable that will be set to 1 if a button has been pressed. 
+Within the "readInput" function, we use a loop to read the user input for a number equal to the game level. We used a flag as a variable that will be set to 1 if a button has been pressed. The loop runs whenever the flag is 0. When a button is pressed, the LED state for that button is set to HIGH, the user input array is set, the flag is set to 1, turns on the buzzer for one second, turns off the buzzer, and then checks if the user input was correct or incorrect. 
