@@ -15,3 +15,5 @@ The last two functions of the program are "wrong" and "correct" functions.
 The "wrong" function is run when the user input is wrong. After .5 seconds, a low tone is played and all 3 LEDs light up at the same time. after .5 seconds, the buzzer turns off and the 3 LEDs turn off. The level is then reset back to 1 and the game starts over.
 
 The "correct" function is run when the user input is correct. After a .5 second delay, the level is incremented by 1 to move up to the next level and the program is run again. This runs until level 20 is reached.
+
+For our code we assigned pushbutton inputs to pins A0, A1, and A2 and LED outputs to pins 11, 12, and 13 of the Arduino. This can be changed to any combination of pins you choose. However the code will need to be adjusted accordingly and you will have to wire the circuit differently to match your pin choices. 
