@@ -9,3 +9,4 @@ Parts required to recreate this circuit:
 * Breadboard x1
 * Wires x13
 
+If you would like to add more LEDs/pushbuttons ETC., the parts required will adjust accordingly. 
