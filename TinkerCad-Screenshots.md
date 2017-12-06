@@ -4,6 +4,7 @@ This first circuit is a simple circuit that controls an LED using a pushbutton. 
 
 This next circuit controls a piezo buzzer. A program can be made to control the buzzer. For instance, you can have the buzzer emit a tone on and off every second, or have it play a jingle.
 
+![](https://imgur.com/3xWjkMw)
 
 This final circuit is the design of our Simon Says game. We combined the first two circuits to successfully creative an interactive game design. Each button controls one of the LEDs and the piezo buzzer plays a unique tone for each LED. Combined with our game program, the circuit simulates a full Simon Says game.
 
