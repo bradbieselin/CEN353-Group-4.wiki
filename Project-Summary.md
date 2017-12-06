@@ -17,3 +17,5 @@ The "wrong" function is run when the user input is wrong. After .5 seconds, a lo
 The "correct" function is run when the user input is correct. After a .5 second delay, the level is incremented by 1 to move up to the next level and the program is run again. This runs until level 20 is reached.
 
 For our code we assigned pushbutton inputs to pins A0, A1, and A2, LED outputs to pins 11, 12, and 13, and the piezo buzzer output to pin 9 of the Arduino. This can be changed to any combination of pins you choose. However the code will need to be adjusted accordingly and you will have to wire the circuit differently to match your pin choices. 
+
+![](https://u.teknik.io/k7zPc.JPG)
