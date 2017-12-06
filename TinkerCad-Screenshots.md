@@ -6,6 +6,6 @@ This next circuit controls a piezo buzzer. A program can be made to control the 
 
 ![](https://s7.postimg.org/j1wwfwyhn/Piezo.jpg)
 
-This final circuit is the design of our Simon Says game. We combined the first two circuits to successfully creative an interactive game design. Each button controls one of the LEDs and the piezo buzzer plays a unique tone for each LED. Combined with our game program, the circuit simulates a full Simon Says game.
+This final circuit is the design of our Simon Says game. We combined the first two circuits to successfully create an interactive game design. Each button controls one of the LEDs and the piezo buzzer plays a unique tone for each LED. Combined with our game program, the circuit simulates a full Simon Says game.
 
 <a href="https://ibb.co/d2gUPb"><img src="https://preview.ibb.co/fh00VG/Smashing_Jarv_Jaagub.png" alt="Smashing_Jarv_Jaagub" border="0"></a>
