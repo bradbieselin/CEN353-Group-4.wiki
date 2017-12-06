@@ -1,4 +1,4 @@
-Parts required to recreate this circuit:
+Parts required to create this circuit:
 
 * Pushbutton x3
 * Piezo Buzzer x1
@@ -10,3 +10,4 @@ Parts required to recreate this circuit:
 * Wires x13
 
 If you would like to add more LEDs/pushbuttons ETC., the parts required will adjust accordingly. 
+All of the required parts come with the Arduino Uno kit.
